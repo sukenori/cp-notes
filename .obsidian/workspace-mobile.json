@@ -11,10 +11,14 @@
             "id": "58fe80705e9df0f7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "n 進数.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "n 進数"
             }
           }
         ]
@@ -45,7 +49,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "tag:#N",
+            "query": "tag:#N≦20",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -141,6 +145,7 @@
         "state": {
           "type": "outline",
           "state": {
+            "file": "n 進数.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -177,6 +182,11 @@
   "active": "58fe80705e9df0f7",
   "lastOpenFiles": [
     "bit全探索.md",
+    "/全探索.md",
+    "/bit全探索.md",
+    "/bit.md",
+    "bit（n 進数）全探索.md",
+    "n 進数.md",
     "全探索.md",
     "bit.md",
     "無題のファイル.base",
