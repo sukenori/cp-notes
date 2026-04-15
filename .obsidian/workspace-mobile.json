@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "半分全列挙.md",
+                "file": "全探索.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "半分全列挙"
+              "title": "全探索"
             }
           }
         ]
@@ -182,9 +182,9 @@
   "active": "965240d54a6c5371",
   "lastOpenFiles": [
     "深さ優先探索（再帰的探索）.md",
+    "半分全列挙.md",
     "全探索.md",
     "幅優先探索.md",
-    "半分全列挙.md",
     "動的計画法（DP）.md",
     "再帰関数.md",
     "n 進数.md",
