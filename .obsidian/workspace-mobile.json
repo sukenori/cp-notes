@@ -11,10 +11,14 @@
             "id": "965240d54a6c5371",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "半分全列挙.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "半分全列挙"
             }
           }
         ]
