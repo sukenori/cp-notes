@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "順列・組み合わせ.md",
+                "file": "順列・組み合わせ（写像12相）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "順列・組み合わせ"
+              "title": "順列・組み合わせ（写像12相）"
             }
           }
         ],
@@ -239,7 +239,7 @@
   "active": "3d278a39a97b293c",
   "lastOpenFiles": [
     "全探索.md",
-    "順列・組み合わせ.md",
+    "順列・組み合わせ（写像12相）.md",
     "尺取り法.md",
     "累積和.md",
     "無題のフォルダ",
