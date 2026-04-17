@@ -22,6 +22,7 @@
     "editor:configure-toolbar",
     "editor:toggle-inline-math",
     "editor:insert-mathblock",
-    "editor:insert-codeblock"
+    "editor:insert-codeblock",
+    "editor:insert-table"
   ]
 }
