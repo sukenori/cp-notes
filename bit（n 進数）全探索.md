@@ -9,10 +9,17 @@ for i in 0 ..< 1 shl N:
 [[n 進数]]であれば、
 ```nim
 for i in 0 ..< n ^ N:
+  var x = i
   for j in 0 ..< N:
-    if i div (n ^ j) mod n == 0:
+    let f = x mod n
+    x = x div n
+    case f:
+    of 0:
+    of 1:
+    ...
+    else:
 ```
-もしくは
+もしくは、以下で配列の全組み合わせを生成する
 ```nim
 for i in (0 ..< N).toSeq.repeat(N).product(N):
 ```

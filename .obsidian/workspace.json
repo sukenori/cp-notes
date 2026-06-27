@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "60478c249a216267",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3e6c2d9cf262416",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69f46af9ceecd584",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "bit（n 進数）全探索.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "bit（n 進数）全探索"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0182ccaf43cefbd3",
+    "type": "split",
+    "children": [
+      {
+        "id": "202a5c8236ca8f6c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abebd076b5468e9f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "29c994bb0ba1ee18",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "7dc81f210793b70b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "4d316fee49ad8e1f",
+    "type": "split",
+    "children": [
+      {
+        "id": "789963ac605c7743",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35aadfcd3cfe44f9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "バックリンク"
+            }
+          },
+          {
+            "id": "3b54392fe8152950",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "アウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "f323b6012aa64508",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "f0948f3b757c8e2e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "f3a2d6ffab2134ed",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "bit（n 進数）全探索.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "bit（n 進数）全探索のアウトライン"
+            }
+          },
+          {
+            "id": "31fcb1e837e31cbc",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 288.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "69f46af9ceecd584",
+  "lastOpenFiles": [
+    "Dijkstra法.md",
+    "imos 法.md",
+    "順列・組み合わせ（写像12相）.md",
+    "bit（n 進数）全探索.md",
+    "尺取り法.md",
+    "ようこそ.md",
+    "二分探索.md",
+    "再帰関数.md",
+    "動的計画法（DP）.md",
+    "半分全列挙.md",
+    "幅優先探索.md",
+    "深さ優先探索（再帰的探索）.md",
+    "累積和.md",
+    "bit.md",
+    "無題のファイル 1.base",
+    "bit全探索.md",
+    "全探索.md",
+    "n 進数.md",
+    "リンクを作成.md",
+    "desktop.ini"
+  ]
+}
