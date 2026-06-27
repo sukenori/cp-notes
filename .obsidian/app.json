@@ -24,5 +24,6 @@
     "editor:insert-mathblock",
     "editor:insert-codeblock",
     "editor:insert-table"
-  ]
+  ],
+  "alwaysUpdateLinks": true
 }
