@@ -95,14 +95,10 @@
             "id": "5a0a164e22e671b3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dijkstra法.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Dijkstra法"
+              "title": "新規タブ"
             }
           }
         ],
@@ -266,6 +262,14 @@
   },
   "active": "5a0a164e22e671b3",
   "lastOpenFiles": [
+    "期待値DP.md",
+    "最長共通部分列（LCS）.md",
+    "最短経路問題.md",
+    "剰余.md",
+    "二部グラフ.md",
+    "ナップサック問題.md",
+    "トポロジカルソート.md",
+    "グラフの実装.md",
     "幅優先探索.md",
     "Dijkstra法.md",
     "動的計画法（DP）.md",
@@ -285,7 +289,6 @@
     "bit.md",
     "無題のファイル.base",
     "/bit全探索.md",
-    "/全探索.md",
-    "/bit.md"
+    "/全探索.md"
   ]
 }
