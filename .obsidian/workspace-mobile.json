@@ -95,10 +95,14 @@
             "id": "5a0a164e22e671b3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Kadane のアルゴリズム.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "Kadane のアルゴリズム"
             }
           }
         ],
