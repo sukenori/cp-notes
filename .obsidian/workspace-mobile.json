@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Kadane のアルゴリズム.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -181,6 +181,7 @@
   },
   "active": "5a0a164e22e671b3",
   "lastOpenFiles": [
+    "n 進数.md",
     "Kadane のアルゴリズム.md",
     "期待値DP.md",
     "最長共通部分列（LCS）.md",
@@ -204,7 +205,6 @@
     "imos 法.md",
     "bit（n 進数）全探索.md",
     "再帰関数.md",
-    "n 進数.md",
     "bit全探索.md",
     "bit.md",
     "無題のファイル.base",
