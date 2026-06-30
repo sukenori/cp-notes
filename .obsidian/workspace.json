@@ -11,10 +11,14 @@
             "id": "32773af990b96dee",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Kadane のアルゴリズム.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "Kadane のアルゴリズム"
             }
           }
         ]
@@ -190,6 +194,8 @@
   },
   "active": "32773af990b96dee",
   "lastOpenFiles": [
+    "n 進数.md",
+    "Kadane のアルゴリズム.md",
     "最短経路問題.md",
     "トポロジカルソート.md",
     "二部グラフ.md",
@@ -200,8 +206,6 @@
     "再帰関数.md",
     "期待値DP.md",
     "グラフの実装.md",
-    "n 進数.md",
-    "Kadane のアルゴリズム.md",
     "累積和.md",
     "imos 法.md",
     "全探索.md",
