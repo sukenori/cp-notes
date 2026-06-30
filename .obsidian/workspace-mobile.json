@@ -266,6 +266,7 @@
   },
   "active": "5a0a164e22e671b3",
   "lastOpenFiles": [
+    "Kadane のアルゴリズム.md",
     "期待値DP.md",
     "最長共通部分列（LCS）.md",
     "最短経路問題.md",
@@ -292,7 +293,6 @@
     "bit全探索.md",
     "bit.md",
     "無題のファイル.base",
-    "/bit全探索.md",
-    "/全探索.md"
+    "/bit全探索.md"
   ]
 }
