@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "桁DP.md",
+                "file": "動的計画法（DP）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "桁DP"
+              "title": "動的計画法（DP）"
             }
           }
         ]
@@ -181,6 +181,7 @@
   },
   "active": "5a0a164e22e671b3",
   "lastOpenFiles": [
+    "桁DP.md",
     "動的計画法（DP）.md",
     "順列・組み合わせ（写像12相）.md",
     "累積和.md",
@@ -207,7 +208,6 @@
     "再帰関数.md",
     "bit全探索.md",
     "bit.md",
-    "無題のファイル.base",
-    "/bit全探索.md"
+    "無題のファイル.base"
   ]
 }
