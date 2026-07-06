@@ -9,7 +9,7 @@ dp\[左から何桁目まで確定しているか]\[未満フラグ]\[条件を�
 let
   s=($N)
   l=s.len
-var dp=Seq[N+1,2,2:0]
+var dp=Seq[l+1,2,2:0]
 dp[0][0][0]=1
 for i in 1..l:
   for j in 0..1:
@@ -17,5 +17,5 @@ for i in 1..l:
       for x in 0..9:
         dp[i][(j or x<s[i-1].parseInt).int][(k or f(x)).int]+=dp[i-1][j][k]
 
-echo dp[N][0][1]+dp[N][1][1]
+echo dp[l][0][1]+dp[N][1][1]
 ```
