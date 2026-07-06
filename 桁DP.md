@@ -15,7 +15,7 @@ for i in 1..l:
   for j in 0..1:
     for k in 0..1:
       for x in 0..9:
-        dp[i][j or x<s[i-1].parseInt][1]=dp[i-1][1][1]+10
+        dp[i][j or x<s[i-1].parseInt][k or f(i,x)]=dp[i-1][1][1]+10
   for j in 0..9:
     if 条件i,jが真:
     dp[i][1][1]+=1
