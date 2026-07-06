@@ -12,7 +12,7 @@ dp[0][0][0]=1
 for i in 1..l:
   for j in 0..1:
     for k in 0..1:
-      for l
+      for x in 0..9
         dp[i][j or ][1]=dp[i-1][1][1]+10
   for j in 0..9:
     if 条件i,jが真:
