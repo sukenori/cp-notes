@@ -17,5 +17,5 @@ for i in 1..l:
       for x in 0..9:
         dp[i][(j or x<s[i-1].parseInt).int][(k or f(x)).int]+=dp[i-1][j][k]
 
-echo dp[l][0][1]+dp[N][1][1]
+echo dp[l][0][1]+dp[l][1][1]
 ```
