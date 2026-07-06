@@ -17,6 +17,7 @@ for i in 1..l:
       for x in 0..9:
         dp[i][j or x<s[i-1].parseInt][k or f(i,x)]+=dp[i-1][j][k]
 
+echo dp[N][0][1]+dp[N][1][1]
 ```
 
 dp[i][0][ * ]：上からi桁目までがNと一致している  
