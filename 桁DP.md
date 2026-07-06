@@ -9,6 +9,7 @@ for i in 0..<($N).len:
   for j in 0..9:
     if 条件i,jが真:
     dp[i][1][1]+=1
+    else: dp[i][0][1]
 
 ```
 
