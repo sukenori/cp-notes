@@ -15,6 +15,7 @@ for i in 1..l:
   for j in 0..1:
     for k in 0..1:
       for x in 0..9:
+        if j
         dp[i][(j or x<s[i-1].parseInt).int][(k or f(x)).int]+=dp[i-1][j][k]
 
 echo dp[l][0][1]+dp[l][1][1]
