@@ -12,7 +12,7 @@ dp[0][0][0]=1
 for i in 1..l:
   for j in 0..1:
     for k in 0..1:
-      
+      for l
     dp[i][0][1]
   if dp[i-1][1][1]>0:
     dp[i][1][1]=dp[i-1][1][1]+10
