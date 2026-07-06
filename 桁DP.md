@@ -6,14 +6,16 @@ dp\[左から何桁目まで確定しているか]\[未満フラグ]\[条件を�
 
 ```Nim
 # 条件を満たす個数の場合
-let l=($N).len
+let
+  s=($N)
+  l=s.len
 var dp=Seq[N+1,2,2:0]
 dp[0][0][0]=1
 for i in 1..l:
   for j in 0..1:
     for k in 0..1:
-      for x in 0..9
-        dp[i][j or ][1]=dp[i-1][1][1]+10
+      for x in 0..9:
+        dp[i][j or x<s[i-1].parseInt][1]=dp[i-1][1][1]+10
   for j in 0..9:
     if 条件i,jが真:
     dp[i][1][1]+=1
