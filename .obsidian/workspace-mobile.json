@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "桁DP.md",
+                "file": "動的計画法（DP）.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "桁DP"
+              "title": "動的計画法（DP）"
             }
           }
         ]
@@ -181,13 +181,13 @@
   },
   "active": "5a0a164e22e671b3",
   "lastOpenFiles": [
-    "動的計画法（DP）.md",
+    "Kadane のアルゴリズム.md",
+    "期待値DP.md",
     "桁DP.md",
+    "動的計画法（DP）.md",
     "順列・組み合わせ（写像12相）.md",
     "累積和.md",
-    "Kadane のアルゴリズム.md",
     "n 進数.md",
-    "期待値DP.md",
     "最長共通部分列（LCS）.md",
     "最短経路問題.md",
     "剰余.md",
