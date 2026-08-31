@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "最短経路問題.md",
+                "file": "全探索.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "最短経路問題"
+              "title": "全探索"
             }
           }
         ]
@@ -51,7 +51,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "経路",
+            "query": "再帰",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -183,11 +183,11 @@
   },
   "active": "5a0a164e22e671b3",
   "lastOpenFiles": [
+    "再帰関数.md",
+    "最短経路問題.md",
     "動的計画法（DP）.md",
     "経路復元.md",
     "全探索.md",
-    "最短経路問題.md",
-    "再帰関数.md",
     "二部グラフ.md",
     "尺取り法.md",
     "Kadane のアルゴリズム.md",
