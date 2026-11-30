@@ -11,10 +11,14 @@
             "id": "3b807db60a30d767",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "累積和.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "累積和"
             }
           }
         ]
@@ -37,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "ファイルエクスプローラ"
@@ -188,8 +194,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3b807db60a30d767",
+  "active": "abebd076b5468e9f",
   "lastOpenFiles": [
+    "solved-log/abc486d_2026-11-28_22-47-59_AC.nim",
+    "solved-log/abc486d_2026-11-28_22-32-50.nim",
+    "solved-log/abc486d_2026-11-28_22-26-56_WA.nim",
+    "solved-log/abc486d_2026-11-28_22-15-01_WA.nim",
+    "solved-log/abc486d_2026-11-28_22-08-19_RE.nim",
+    "solved-log/abc486d_2026-11-28_22-04-34_RE.nim",
+    "solved-log/abc486c_2026-11-28_21-14-52_AC.nim",
+    "solved-log/abc486b_2026-11-28_21-06-45_AC.nim",
+    "solved-log/abc486a_2026-11-28_21-02-45_AC.nim",
+    "solved-log/abc485e_2026-11-25_20-15-18.nim",
+    "solved-log/abc485e_2026-11-24_07-39-13_AC.nim",
+    "abc999a.md",
     "動的計画法（DP）.md",
     "累積和.md",
     "ナップサック問題.md",
@@ -213,10 +231,6 @@
     "組み合わせ.md",
     "深さ優先探索（再帰的探索）（DFS）.md",
     "Warshall Floyd法（ワーシャルフロイド法）.md",
-    "Dijkstra法（ダイクストラ法）.md",
-    "幅優先探索（BFS）.md",
-    "最長共通部分列（LCS）.md",
-    "無題のファイル 1.base",
-    "desktop.ini"
+    "Dijkstra法（ダイクストラ法）.md"
   ]
 }
